@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Apple Tracker</title>
+    <link rel="icon" href="a.webp" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Apple Tracker</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h3 id="todayDate"></h3>
+
+    <div class="card">
+        <h2 id="count">0 Apples</h2>
+        <h3 id="calories">0 Calories</h3>
+
+        <button onclick="addApple()">Eat Apple</button>
+        <button onclick="saveToday()">Save Today</button>
+        <button onclick="resetWeek()">Reset Week</button>
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <p>Daily Goal: 5 Apples</p>
+    </div>
+
+    <div class="weekly">
+        <h3>Weekly Progress</h3>
+        <div id="weeklyData"></div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

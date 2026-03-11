@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fdfdfd;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: #a83232;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.container {
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.card {
+    background: #fff3f3;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    font-size: 28px;
+}
+
+.card h3 {
+    font-size: 22px;
+    color: #444;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    background: #a83232;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8c2a2a;
+}
+
+.progress {
+    background: #ddd;
+    border-radius: 5px;
+    height: 20px;
+    margin: 15px 0;
+}
+
+.progress-bar {
+    background: #4caf50;
+    height: 100%;
+    width: 0%;
+    border-radius: 5px;
+}
+
+.weekly {
+    margin-top: 20px;
+}
+
+.weekly .day {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.home {
+    padding: 40px;
+}
+
+.hero-img {
+    width: 200px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #a83232;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+}
